@@ -10,7 +10,7 @@ def calcular_y(X, W, b=0):
 
 # Cargad el modelo preentrenado
 st.image("./img/neurona.png")
-st.title("Neuranas basicas")
+st.title("¡Hola neurona!")
 
 tabs = st.tabs(["Una entrada", "Dos entradas", "Tres entradas y sesgo"])
 
